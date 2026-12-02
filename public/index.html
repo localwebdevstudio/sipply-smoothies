@@ -63,7 +63,7 @@ body{
 
 /* ---------- UI ---------- */
 .ui{position:fixed;inset:0;z-index:10;pointer-events:none;text-shadow:var(--ts)}
-.ui a,.ui button{
+:where(.ui a,.ui button){
   pointer-events:auto;background:none;border:0;color:#fff;font:inherit;
   text-decoration:none;cursor:pointer;text-shadow:inherit;
 }
